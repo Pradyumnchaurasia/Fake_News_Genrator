@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
